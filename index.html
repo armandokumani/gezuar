@@ -67,7 +67,6 @@
     "Uroj që viti i ri të na sjellë sa më shumë të qeshura, qetësi dhe dashuri.",
     "Të dua shumë Qofte! ❤️"
   ];
-  const FROM = "Armando";
   // ==================
 
   const cv = document.getElementById("sky"), ctx = cv.getContext("2d");
@@ -205,11 +204,10 @@
 
   document.getElementById("title").textContent = TITLE;
   const linesEl = document.getElementById("lines");
-  for (const txt of [...MESSAGE, FROM]) {
+  for (const txt of MESSAGE) {
     const d = document.createElement("p");
     d.className = "line"; d.textContent = txt; linesEl.appendChild(d);
   }
-  linesEl.lastChild.classList.add("sign");
 
   function start() {
     started = true;
